@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Calculator Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="invoice-container">
+        <header class="invoice-header">
+            <div>
+                <h1>MO EVENT SERVICES</h1>
+                <p>123 Business Street</p>
+                <p>Brooklyn, NY 11201</p>
+                <p>Email: contact@motech.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+
+            <div class="invoice-info">
+                <h2>INVOICE</h2>
+                <label>Invoice #</label>
+                <input type="text" value="1001">
+
+                <label>Date</label>
+                <input type="date">
+            </div>
+        </header>
+
+        <section class="details">
+            <div>
+                <h3>Bill To</h3>
+                <input type="text" placeholder="Client Name">
+                <input type="text" placeholder="Client Address">
+                <input type="email" placeholder="Client Email">
+            </div>
+
+            <div>
+                <h3>For</h3>
+                <textarea placeholder="Description of service"></textarea>
+            </div>
+        </section>
+
+        <section class="items">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th>Qty</th>
+                        <th>Rate</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><input type="text" placeholder="Service/item"></td>
+                        <td><input type="number" class="qty" value="1"></td>
+                        <td><input type="number" class="rate" value="0"></td>
+                        <td class="amount">$0.00</td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="text" placeholder="Service/item"></td>
+                        <td><input type="number" class="qty" value="1"></td>
+                        <td><input type="number" class="rate" value="0"></td>
+                        <td class="amount">$0.00</td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="text" placeholder="Service/item"></td>
+                        <td><input type="number" class="qty" value="1"></td>
+                        <td><input type="number" class="rate" value="0"></td>
+                        <td class="amount">$0.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="totals">
+            <div>
+                <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                <p>Tax 8.875%: <span id="tax">$0.00</span></p>
+                <h3>Total: <span id="total">$0.00</span></h3>
+            </div>
+        </section>
+
+        <footer>
+            <p><strong>Notes:</strong> Thank you for your business.</p>
+            <p>Please contact us if you have any questions about this invoice.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

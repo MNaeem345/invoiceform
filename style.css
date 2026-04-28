@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+.invoice-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 60px;
+    border: 2px solid #000;
+}
+
+/* HEADER (updated to match tutorial) */
+.invoice-header {
+    background: #1f4e79;
+    color: white;
+    padding: 30px 20px;
+    margin-bottom: 25px;
+}
+
+.invoice-header h1 {
+    margin: 0;
+    color: white;
+    font-size: 28px;
+}
+
+.invoice-header p {
+    margin: 5px 0;
+}
+
+/* INVOICE INFO */
+.invoice-info {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.invoice-info h2 {
+    color: #1f4e79;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* FORM INPUTS */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #9fb3c8;
+    box-sizing: border-box;
+}
+
+/* BILL TO + FOR */
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+    margin: 40px 0;
+}
+
+.details h3 {
+    color: #1f4e79;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+textarea {
+    height: 95px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #1f4e79;
+    color: white;
+    padding: 12px;
+    font-weight: normal;
+}
+
+td {
+    border: 1px solid #9fb3c8;
+    padding: 10px;
+    height: 35px;
+}
+
+.amount {
+    text-align: right;
+    font-weight: bold;
+}
+
+/* TOTALS (updated layout to match tutorial) */
+.totals {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+}
+
+.totals div {
+    width: 300px;
+}
+
+.totals p,
+.totals h3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+}
+
+.totals span {
+    border: 1px solid #9fb3c8;
+    padding: 10px;
+    text-align: center;
+}
+
+#total {
+    background: #1f4e79;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    border-top: none;
+    padding-top: 15px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 700px) {
+    .invoice-header,
+    .details {
+        display: block;
+    }
+
+    .invoice-info {
+        margin-top: 20px;
+    }
+
+    .invoice-container {
+        padding: 25px;
+    }
+}
